@@ -1,65 +1,187 @@
 {
   "meta": {
-    "version": "0.1.0",
-    "lastUpdated": "2026-07-07",
-    "note": "ガチバ攻略サイト — キャラクターデータ。共同開発者はこのファイルを直接編集してデータを追加してください。"
+    "schema_version": "2.0.0",
+    "site_term": "ガチバ",
+    "game_version": "",
+    "season": "",
+    "environment_label": "",
+    "last_updated": "",
+    "policy": {
+      "priority": "主観より環境データ（高レート・競技シーンの採用実績）を優先する",
+      "evidence_required": "すべての評価・相性・ビルドには rationale（根拠）と evidence_source（出典）を記入する",
+      "build_flexibility": "ビルドは固定しない。マップ・編成ごとに build_options を複数登録する",
+      "patch_aware": "パッチで評価が変わるため environment を必ず更新する"
+    },
+    "field_guide": {
+      "draft_performance": "first_pick_score / late_pick_score は 1〜10。根拠必須。未検証は null",
+      "mode_ratings": "rating は S / A / B / C / D / 未評価。rationale と evidence_source 必須",
+      "matchups.reason_tags": "射程差 / 壁利用 / スーパー対抗 / 機動力 / バースト / ゾーンコントロール / 召喚物対策 など",
+      "compositions.verified_in_competitive": "競技シーンで再現確認済みか true/false"
+    }
   },
   "brawlers": [
     {
       "id": "shelly",
-      "name": "Shelly",
-      "nameJa": "シェリー",
-      "rarity": "Common",
-      "class": "Shotgunner",
-      "stats": {
-        "health": 5400,
-        "attackDamage": 420,
-        "attackRange": "Normal",
-        "movementSpeed": "Normal",
-        "reloadSpeed": "Fast"
+      "name": "シェリー",
+      "icon": "images/shelly.png",
+      "has_hypercharge": true,
+
+      "environment": {
+        "evaluated_for": "",
+        "last_updated": "",
+        "sources": []
       },
-      "starPowers": [
+
+      "draft_performance": {
+        "first_pick_score": null,
+        "first_pick_rationale": "",
+        "late_pick_score": null,
+        "late_pick_rationale": "",
+        "evidence_source": ""
+      },
+
+      "pick_criteria": {
+        "is_first_pickable": null,
+        "first_pick_reason": "",
+        "when_to_pick": "",
+        "when_to_pick_rationale": "",
+        "evidence_source": ""
+      },
+
+      "build_options": [
         {
-          "name": "Shell Shock",
-          "nameJa": "シェルショック",
-          "description": "通常攻撃が敵を短時間スロウさせる",
-          "recommended": true
+          "label": "",
+          "gadget": "",
+          "star_power": "",
+          "hypercharge": "",
+          "context": {
+            "maps": [],
+            "map_types": [],
+            "composition_note": ""
+          },
+          "rationale": "",
+          "evidence_source": ""
+        }
+      ],
+
+      "recommended_gears": [
+        {
+          "gear": "",
+          "slot": 1,
+          "context": "",
+          "rationale": "",
+          "evidence_source": ""
+        }
+      ],
+
+      "mode_ratings": [
+        {
+          "mode": "brawl_ball",
+          "mode_label_ja": "ブロスト",
+          "rating": "未評価",
+          "rationale": "",
+          "evidence_source": ""
         },
         {
-          "name": "Band-Aid",
-          "nameJa": "バンドエイド",
-          "description": "HP40%以下で自動回復する",
-          "recommended": false
-        }
-      ],
-      "gadgets": [
-        {
-          "name": "Fast Forward",
-          "nameJa": "ファストフォワード",
-          "description": "8秒間移動速度が大幅アップ",
-          "recommended": true
+          "mode": "hot_zone",
+          "mode_label_ja": "ホットゾーン",
+          "rating": "未評価",
+          "rationale": "",
+          "evidence_source": ""
         },
         {
-          "name": "Clay Pigeon",
-          "nameJa": "クレイピジョン",
-          "description": "集中砲火を放ちダメージ増加",
-          "recommended": false
-        }
-      ],
-      "recommendedMaps": [
+          "mode": "knockout",
+          "mode_label_ja": "ノックアウト",
+          "rating": "未評価",
+          "rationale": "",
+          "evidence_source": ""
+        },
         {
-          "mapId": "hard-rock-mine",
-          "mapName": "Hard Rock Mine",
-          "mode": "Gem Grab",
-          "rating": "B"
+          "mode": "bounty",
+          "mode_label_ja": "バウンティ",
+          "rating": "未評価",
+          "rationale": "",
+          "evidence_source": ""
+        },
+        {
+          "mode": "gem_grab",
+          "mode_label_ja": "ジェムグラブ",
+          "rating": "未評価",
+          "rationale": "",
+          "evidence_source": ""
+        },
+        {
+          "mode": "heist",
+          "mode_label_ja": "ヘイスト",
+          "rating": "未評価",
+          "rationale": "",
+          "evidence_source": ""
         }
       ],
+
+      "maps": {
+        "strong": [
+          {
+            "map_id": "",
+            "map_name": "",
+            "mode": "",
+            "rationale": "",
+            "evidence_source": ""
+          }
+        ],
+        "weak": [
+          {
+            "map_id": "",
+            "map_name": "",
+            "mode": "",
+            "rationale": "",
+            "evidence_source": ""
+          }
+        ]
+      },
+
       "matchups": {
-        "advantage": ["bo", "nita", "jessie"],
-        "disadvantage": ["colt", "piper", "brock"],
-        "even": ["bull", "primo"]
+        "favorable": [
+          {
+            "name": "",
+            "icon": "images/.png",
+            "link": "brawlers/.html",
+            "reason": "",
+            "reason_tags": [],
+            "evidence_source": ""
+          }
+        ],
+        "unfavorable": [
+          {
+            "name": "",
+            "icon": "images/.png",
+            "link": "brawlers/.html",
+            "reason": "",
+            "reason_tags": [],
+            "evidence_source": ""
+          }
+        ]
       },
-      "notes": "サンプルデータ — 数値・相性は今後精査予定"
+
+      "compositions": [
+        {
+          "name": "",
+          "members": [],
+          "mode": "",
+          "map_context": "",
+          "rationale": "",
+          "verified_in_competitive": false,
+          "evidence_source": ""
+        }
+      ],
+
+      "tips_and_combos": [
+        {
+          "tip": "",
+          "rationale": "",
+          "evidence_source": ""
+        }
+      ]
     }
   ]
 }

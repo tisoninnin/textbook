@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="シェリー ガチバ攻略 — ビルド・相性・マップ適性・ドラフト評価">
+  <title>シェリー 攻略 | ガチバ攻略</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body data-brawler-id="shelly" data-json-path="../data/brawlers.json">
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="../index.html" class="logo">
+        <span class="logo-icon" aria-hidden="true">★</span>
+        <span class="logo-text">ガチバ攻略</span>
+      </a>
+      <nav class="main-nav" aria-label="メインナビゲーション">
+        <ul>
+          <li><a href="../index.html#brawlers" class="nav-link nav-link--active">キャラ一覧</a></li>
+          <li><a href="../index.html#maps" class="nav-link">マップ一覧</a></li>
+          <li><a href="../index.html#guides" class="nav-link">攻略記事</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="brawler-page">
+
+    <!-- Fの法則：左上にキャラ名（最大サイズ） -->
+    <section class="brawler-hero">
+      <div class="brawler-hero__main">
+        <div class="brawler-hero__icon-wrap">
+          <img id="brawler-hero-icon" src="../images/shelly.png" alt="シェリー" class="brawler-hero__icon">
+        </div>
+        <div class="brawler-hero__info">
+          <h1 id="brawler-name" class="brawler-hero__name">シェリー</h1>
+          <p class="brawler-hero__sub">ガチバ個別攻略 — 根拠・出典付きデータ</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 環境情報バナー（パッチ・シーズン追跡） -->
+    <section id="environment-banner" class="env-banner-wrap">
+      <p class="loading-msg">読み込み中…</p>
+    </section>
+
+    <div class="brawler-layout">
+
+      <!-- ピック基準：初手可否 → いつピックするか -->
+      <section class="info-card info-card--wide">
+        <h2 class="info-card__title">🎯 ピック基準</h2>
+        <div id="pick-criteria" class="info-card__body">
+          <p class="loading-msg">読み込み中…</p>
+        </div>
+      </section>
+
+      <!-- ドラフト性能（数値化） -->
+      <section class="info-card info-card--wide">
+        <h2 class="info-card__title">📊 ドラフト性能</h2>
+        <div id="draft-performance" class="info-card__body">
+          <p class="loading-msg">読み込み中…</p>
+        </div>
+      </section>
+
+      <!-- ビルド（複数パターン） -->
+      <section class="info-card info-card--wide">
+        <h2 class="info-card__title">⚙️ 推奨ビルド（状況別）</h2>
+        <p class="info-card__note">マップ・編成で変わるため、固定ビルドは設けません。</p>
+        <div id="build-options" class="info-card__body build-options-grid">
+          <p class="loading-msg">読み込み中…</p>
+        </div>
+      </section>
+
+      <!-- おすすめギア -->
+      <section class="info-card">
+        <h2 class="info-card__title">🔧 おすすめギア</h2>
+        <div id="recommended-gears" class="info-card__body gear-grid">
+          <p class="loading-msg">読み込み中…</p>
+        </div>
+      </section>
+
+      <!-- モード適性 -->
+      <section class="info-card">
+        <h2 class="info-card__title">🎮 モード適性</h2>
+        <div id="mode-ratings" class="info-card__body">
+          <p class="loading-msg">読み込み中…</p>
+        </div>
+      </section>
+
+      <!-- マップ適性 -->
+      <section class="info-card info-card--wide">
+        <h2 class="info-card__title">🗺️ マップ適性</h2>
+        <div class="map-section">
+          <div class="map-group">
+            <h3 class="map-group__label map-group__label--strong">得意マップ</h3>
+            <div id="maps-strong" class="info-card__body">
+              <p class="loading-msg">読み込み中…</p>
+            </div>
+          </div>
+          <div class="map-group">
+            <h3 class="map-group__label map-group__label--weak">不得意マップ</h3>
+            <div id="maps-weak" class="info-card__body">
+              <p class="loading-msg">読み込み中…</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 相性（根拠付き） -->
+      <section class="info-card info-card--wide">
+        <h2 class="info-card__title">⚔️ 相性</h2>
+        <div class="matchup-section">
+          <div class="matchup-group">
+            <h3 class="matchup-group__label matchup-group__label--fav">有利なキャラ</h3>
+            <div id="matchups-favorable" class="info-card__body">
+              <p class="loading-msg">読み込み中…</p>
+            </div>
+          </div>
+          <div class="matchup-group">
+            <h3 class="matchup-group__label matchup-group__label--unfav">苦手なキャラ</h3>
+            <div id="matchups-unfavorable" class="info-card__body">
+              <p class="loading-msg">読み込み中…</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 編成（実戦性重視） -->
+      <section class="info-card info-card--wide">
+        <h2 class="info-card__title">🤝 編成例（実戦確認ベース）</h2>
+        <div id="compositions" class="info-card__body composition-grid">
+          <p class="loading-msg">読み込み中…</p>
+        </div>
+      </section>
+
+      <!-- コンボ・小技 -->
+      <section class="info-card info-card--wide">
+        <h2 class="info-card__title">💡 コンボ・小技</h2>
+        <div id="tips" class="info-card__body">
+          <p class="loading-msg">読み込み中…</p>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>ガチバ攻略 — 共同開発プロジェクト（非公式ファンサイト）</p>
+    <p class="footer-note">Supercell は本サイトを公式に支持・後援していません。</p>
+  </footer>
+
+  <script src="../js/render-brawler.js"></script>
+</body>
+</html>

@@ -3,13 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="ブロスタ ガチバトル攻略サイト — キャラ相性・マップ適性・おすすめビルドをまとめて確認">
-  <title>ガチバ攻略 | Brawl Stars Ranked Guide</title>
+  <meta name="description" content="ブロスタ ガチバ攻略サイト — 根拠付きのビルド・相性・マップ適性・ドラフト評価">
+  <title>ガチバ攻略 | Brawl Stars</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <!-- ヘッダー：Fの法則 — 左上にロゴ・最重要ナビを配置 -->
   <header class="site-header">
     <div class="header-inner">
       <a href="index.html" class="logo">
@@ -28,122 +27,103 @@
 
   <main>
 
-    <!-- ヒーロー：Zの法則 — 左上→右上→左下→右下の視線誘導 -->
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero-content">
-        <p class="hero-badge">Brawl Stars Ranked Guide</p>
+        <p class="hero-badge">Brawl Stars ガチバ</p>
         <h1 id="hero-title" class="hero-title">
-          ガチバトルを<br><span class="hero-title-accent">勝ち抜く</span>ための攻略ハブ
+          ガチバを<br><span class="hero-title-accent">根拠付きで</span>攻略する
         </h1>
         <p class="hero-desc">
-          全キャラのステータス・おすすめスタパ/ガジェット・適正マップ・相性データを
-          ひと目で確認できる共同開発中の攻略サイトです。
+          環境データ・出典・根拠を前提にしたガチバ攻略ハブ。
+          ビルド・相性・マップ適性・ドラフト評価を共同で蓄積します。
         </p>
         <div class="hero-actions">
           <a href="#brawlers" class="btn btn--primary">キャラを探す</a>
-          <a href="#maps" class="btn btn--secondary">マップを見る</a>
+          <a href="brawlers/shelly.html" class="btn btn--secondary">シェリーの枠を見る</a>
         </div>
       </div>
       <div class="hero-visual" aria-hidden="true">
         <div class="hero-stat-card">
-          <span class="hero-stat-label">収録キャラ</span>
-          <span class="hero-stat-value">Coming Soon</span>
+          <span class="hero-stat-label">データ形式</span>
+          <span class="hero-stat-value">schema v2</span>
         </div>
-        <div class="hero-stat-card hero-stat-card--accent">
-          <span class="hero-stat-label">収録マップ</span>
-          <span class="hero-stat-value">Coming Soon</span>
+        <div class="hero-stat-card hero-stat-card--blue">
+          <span class="hero-stat-label">方針</span>
+          <span class="hero-stat-value">再現性・根拠・環境適応</span>
         </div>
       </div>
     </section>
 
-    <!-- クイックリンク：Fの法則 — 横方向のスキャンライン -->
     <section class="quick-links" aria-label="クイックアクセス">
       <a href="#brawlers" class="quick-link-card">
         <span class="quick-link-icon" aria-hidden="true">🎯</span>
-        <span class="quick-link-label">キャラ相性</span>
-        <span class="quick-link-desc">有利・不利マッチアップ</span>
+        <span class="quick-link-label">ピック基準</span>
+        <span class="quick-link-desc">初手 / 後出し・状況別判断</span>
       </a>
-      <a href="#maps" class="quick-link-card">
+      <a href="brawlers/shelly.html" class="quick-link-card">
+        <span class="quick-link-icon" aria-hidden="true">⚙️</span>
+        <span class="quick-link-label">状況別ビルド</span>
+        <span class="quick-link-desc">マップ・編成ごとの推奨</span>
+      </a>
+      <a href="brawlers/shelly.html" class="quick-link-card">
         <span class="quick-link-icon" aria-hidden="true">🗺️</span>
         <span class="quick-link-label">マップ適性</span>
-        <span class="quick-link-desc">キャラ別おすすめマップ</span>
-      </a>
-      <a href="#guides" class="quick-link-card">
-        <span class="quick-link-icon" aria-hidden="true">📖</span>
-        <span class="quick-link-label">ビルドガイド</span>
-        <span class="quick-link-desc">スタパ・ガジェット選び</span>
+        <span class="quick-link-desc">得意 / 不得意と根拠</span>
       </a>
     </section>
 
-    <!-- キャラ一覧プレースホルダー -->
     <section id="brawlers" class="section">
       <div class="section-header">
         <h2 class="section-title">キャラクター一覧</h2>
-        <p class="section-desc">全キャラのステータス・ビルド・相性データ（準備中）</p>
+        <p class="section-desc">data/brawlers.json から自動読み込み — 各ページで根拠・出典を確認</p>
       </div>
       <div class="card-grid" id="brawler-grid">
-        <!-- JS または brawlers.html から動的に読み込み予定 -->
-        <a href="brawlers.html" class="card card--placeholder">
-          <div class="card-icon" aria-hidden="true">+</div>
-          <div class="card-body">
-            <h3 class="card-title">全キャラ一覧へ</h3>
-            <p class="card-desc">ステータス・スタパ/ガジェット・相性を確認</p>
+        <a href="brawlers/shelly.html" class="card card--brawler">
+          <div class="card-icon-wrap">
+            <img src="images/shelly.png" alt="シェリー" class="card-brawler-img"
+              onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+            <span class="card-icon card-icon--brawler" style="display:none">シ</span>
           </div>
-          <span class="card-badge card-badge--soon">Coming Soon</span>
+          <div class="card-body">
+            <h3 class="card-title">シェリー</h3>
+            <p class="card-meta">❓ 未評価</p>
+            <p class="card-desc">ビルド未記入</p>
+          </div>
+          <span class="card-badge">HC</span>
         </a>
-        <article class="card card--sample">
-          <div class="card-icon card-icon--brawler" aria-hidden="true">S</div>
-          <div class="card-body">
-            <h3 class="card-title">Shelly</h3>
-            <p class="card-meta">Common / Shotgunner</p>
-            <p class="card-desc">サンプルデータ — data/brawlers.json 参照</p>
-          </div>
-          <span class="card-badge">Sample</span>
-        </article>
       </div>
     </section>
 
-    <!-- マップ一覧プレースホルダー -->
     <section id="maps" class="section section--alt">
       <div class="section-header">
         <h2 class="section-title">マップ一覧</h2>
-        <p class="section-desc">モード別マップとキャラ適性（準備中）</p>
+        <p class="section-desc">ガチバのマップ適性データ（準備中）</p>
       </div>
       <div class="card-grid">
         <a href="maps.html" class="card card--placeholder">
           <div class="card-icon" aria-hidden="true">+</div>
           <div class="card-body">
             <h3 class="card-title">全マップ一覧へ</h3>
-            <p class="card-desc">バウンティ・ブロバ・ホットゾーン等の適正キャラ</p>
+            <p class="card-desc">モード別マップとキャラ適性（根拠付き）</p>
           </div>
-          <span class="card-badge card-badge--soon">Coming Soon</span>
+          <span class="card-badge card-badge--soon">準備中</span>
         </a>
-        <article class="card card--sample">
-          <div class="card-icon card-icon--map" aria-hidden="true">M</div>
-          <div class="card-body">
-            <h3 class="card-title">Hard Rock Mine</h3>
-            <p class="card-meta">Gem Grab / Closed</p>
-            <p class="card-desc">サンプル — マップデータは今後追加</p>
-          </div>
-          <span class="card-badge">Sample</span>
-        </article>
       </div>
     </section>
 
-    <!-- 攻略記事プレースホルダー -->
     <section id="guides" class="section">
       <div class="section-header">
         <h2 class="section-title">攻略記事</h2>
-        <p class="section-desc">ガチバの立ち回り・メタ分析（準備中）</p>
+        <p class="section-desc">ガチバ環境メモ・パッチ対応ログ（準備中）</p>
       </div>
       <div class="card-grid card-grid--single">
         <a href="guides.html" class="card card--placeholder card--wide">
           <div class="card-icon" aria-hidden="true">+</div>
           <div class="card-body">
             <h3 class="card-title">攻略記事一覧へ</h3>
-            <p class="card-desc">シーズンメタ・立ち回り・編成例を掲載予定</p>
+            <p class="card-desc">環境更新ログ・メタ分析を掲載予定</p>
           </div>
-          <span class="card-badge card-badge--soon">Coming Soon</span>
+          <span class="card-badge card-badge--soon">準備中</span>
         </a>
       </div>
     </section>
@@ -155,5 +135,6 @@
     <p class="footer-note">Supercell は本サイトを公式に支持・後援していません。</p>
   </footer>
 
+  <script src="js/load-index-brawlers.js"></script>
 </body>
 </html>
