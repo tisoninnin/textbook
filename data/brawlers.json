@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "version": "0.1.0",
+    "lastUpdated": "2026-07-07",
+    "note": "ガチバ攻略サイト — キャラクターデータ。共同開発者はこのファイルを直接編集してデータを追加してください。"
+  },
+  "brawlers": [
+    {
+      "id": "shelly",
+      "name": "Shelly",
+      "nameJa": "シェリー",
+      "rarity": "Common",
+      "class": "Shotgunner",
+      "stats": {
+        "health": 5400,
+        "attackDamage": 420,
+        "attackRange": "Normal",
+        "movementSpeed": "Normal",
+        "reloadSpeed": "Fast"
+      },
+      "starPowers": [
+        {
+          "name": "Shell Shock",
+          "nameJa": "シェルショック",
+          "description": "通常攻撃が敵を短時間スロウさせる",
+          "recommended": true
+        },
+        {
+          "name": "Band-Aid",
+          "nameJa": "バンドエイド",
+          "description": "HP40%以下で自動回復する",
+          "recommended": false
+        }
+      ],
+      "gadgets": [
+        {
+          "name": "Fast Forward",
+          "nameJa": "ファストフォワード",
+          "description": "8秒間移動速度が大幅アップ",
+          "recommended": true
+        },
+        {
+          "name": "Clay Pigeon",
+          "nameJa": "クレイピジョン",
+          "description": "集中砲火を放ちダメージ増加",
+          "recommended": false
+        }
+      ],
+      "recommendedMaps": [
+        {
+          "mapId": "hard-rock-mine",
+          "mapName": "Hard Rock Mine",
+          "mode": "Gem Grab",
+          "rating": "B"
+        }
+      ],
+      "matchups": {
+        "advantage": ["bo", "nita", "jessie"],
+        "disadvantage": ["colt", "piper", "brock"],
+        "even": ["bull", "primo"]
+      },
+      "notes": "サンプルデータ — 数値・相性は今後精査予定"
+    }
+  ]
+}
