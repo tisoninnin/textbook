@@ -9,12 +9,24 @@
   "brawler": {
     "id": "shelly",
     "name": "シェリー",
-    "icon": "images/shelly.png",
+    "icon": "https://media.ffycdn.net/eu/supercell/Lu4LHRb5vvpbx2zkNktf.png",
     "has_hypercharge": true,
     "environment": {
       "evaluated_for": "",
       "last_updated": "",
       "sources": []
+    },
+    "basic_stats": {
+      "health": "3900 / 7800",
+      "movement_speed": "高速",
+      "attack_name": "バックショット",
+      "attack_damage": "5×300 / 5×600",
+      "attack_range": "長距離",
+      "reload_speed": "普通",
+      "super_name": "スーパーシェル",
+      "super_damage": "9×320 / 9×640",
+      "super_range": "長距離",
+      "super_hits": "10ヒット"
     },
     "draft_performance": {
       "first_pick_score": null,

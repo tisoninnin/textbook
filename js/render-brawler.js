@@ -42,6 +42,7 @@
 
     setText("brawler-name", b.name);
     setHtml("environment-banner", renderEnvironmentBanner(b, meta));
+    setHtml("basic-stats", renderBasicStats(b.basic_stats));
     setHtml("pick-criteria", renderPickCriteria(b));
     setHtml("draft-performance", renderDraftPerformance(b.draft_performance));
     setHtml("build-options", renderBuildOptions(b));
@@ -94,6 +95,30 @@
       .replace(/</g, "&lt;")
       .replace(/>/g, "&gt;")
       .replace(/"/g, "&quot;");
+  }
+
+  function renderBasicStats(stats) {
+    if (!stats) {
+      return `<p class="empty-msg">${TODO}</p>`;
+    }
+    const items = [
+      ["HP", stats.health],
+      ["移動速度", stats.movement_speed],
+      ["通常攻撃", stats.attack_name],
+      ["攻撃ダメージ", stats.attack_damage],
+      ["射程", stats.attack_range],
+      ["リロード速度", stats.reload_speed],
+      ["スーパー", stats.super_name],
+      ["スーパー ダメージ", stats.super_damage],
+      ["スーパー射程", stats.super_range],
+      ["チャージヒット数", stats.super_hits]
+    ];
+    return `
+      <dl class="context-list">${items.map(([label, value]) => `
+        <div class="context-list__item">
+          <dt>${esc(label)}</dt>
+          <dd>${display(value)}</dd>
+        </div>`).join("")}</dl>`;
   }
 
   function renderEnvironmentBanner(b, meta) {
