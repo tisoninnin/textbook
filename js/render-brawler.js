@@ -1,12 +1,13 @@
 /**
- * キャラ個別ページ共通レンダラー（schema v2）
- * データは brawlers.json を参照。内容の記入は共同開発者が行う。
+ * キャラ個別ページ共通レンダラー
+ * 各ページは自身の ID をもとに data/brawlers/<id>.json を読み込む
  */
 (function () {
-  const brawlerId = document.body.dataset.brawlerId;
+  const body = document.body;
+  const brawlerId = body.dataset.brawlerId || deriveBrawlerIdFromPath() || deriveBrawlerIdFromQuery();
   if (!brawlerId) return;
 
-  const JSON_PATH = document.body.dataset.jsonPath || "../data/brawlers.json";
+  const JSON_PATH = body.dataset.jsonPath || `../data/brawlers/${brawlerId}.json`;
   const TODO = "（未記入 — 根拠・出典を記入してください）";
 
   fetch(JSON_PATH)
@@ -15,14 +16,26 @@
       return res.json();
     })
     .then((data) => {
-      const brawler = data.brawlers.find((b) => b.id === brawlerId);
+      const payload = data && data.brawler ? data.brawler : data;
+      const brawler = payload && payload.id ? payload : (data.brawlers || []).find((b) => b.id === brawlerId);
       if (!brawler) throw new Error(`キャラ "${brawlerId}" が見つかりません`);
-      renderPage(brawler, data.meta);
+      renderPage(brawler, data.meta || {});
     })
     .catch((err) => {
       const main = document.querySelector(".brawler-page");
       if (main) main.innerHTML = `<p class="error-msg">⚠️ ${err.message}</p>`;
     });
+
+  function deriveBrawlerIdFromPath() {
+    const path = window.location.pathname.split("/").pop() || "";
+    const clean = path.replace(/\.html$/i, "");
+    return clean && clean !== "index" ? clean : "";
+  }
+
+  function deriveBrawlerIdFromQuery() {
+    const params = new URLSearchParams(window.location.search);
+    return params.get("id") || "";
+  }
 
   function renderPage(b, meta) {
     document.title = `${b.name} 攻略 | ガチバ攻略`;
@@ -50,7 +63,11 @@
   }
 
   function resolvePath(p) {
-    return p.startsWith("../") ? p : "../" + p;
+    if (!p) return "";
+    if (/^https?:\/\//i.test(p)) return p;
+    if (/^data:/i.test(p)) return p;
+    if (/^\/\//.test(p)) return p;
+    return p.startsWith("../") || p.startsWith("./") || p.startsWith("/") ? p : "../" + p;
   }
 
   function setText(id, text) {

@@ -1,0 +1,162 @@
+{
+  "meta": {
+    "schema_version": "2.0.0",
+    "game_version": "",
+    "season": "",
+    "environment_label": "",
+    "last_updated": ""
+  },
+  "brawler": {
+    "id": "shelly",
+    "name": "シェリー",
+    "icon": "images/shelly.png",
+    "has_hypercharge": true,
+    "environment": {
+      "evaluated_for": "",
+      "last_updated": "",
+      "sources": []
+    },
+    "draft_performance": {
+      "first_pick_score": null,
+      "first_pick_rationale": "",
+      "late_pick_score": null,
+      "late_pick_rationale": "",
+      "evidence_source": ""
+    },
+    "pick_criteria": {
+      "is_first_pickable": null,
+      "first_pick_reason": "",
+      "when_to_pick": "",
+      "when_to_pick_rationale": "",
+      "evidence_source": ""
+    },
+    "build_options": [
+      {
+        "label": "",
+        "gadget": "",
+        "star_power": "",
+        "hypercharge": "",
+        "context": {
+          "maps": [],
+          "map_types": [],
+          "composition_note": ""
+        },
+        "rationale": "",
+        "evidence_source": ""
+      }
+    ],
+    "recommended_gears": [
+      {
+        "gear": "",
+        "slot": 1,
+        "context": "",
+        "rationale": "",
+        "evidence_source": ""
+      }
+    ],
+    "mode_ratings": [
+      {
+        "mode": "brawl_ball",
+        "mode_label_ja": "ブロスト",
+        "rating": "未評価",
+        "rationale": "",
+        "evidence_source": ""
+      },
+      {
+        "mode": "hot_zone",
+        "mode_label_ja": "ホットゾーン",
+        "rating": "未評価",
+        "rationale": "",
+        "evidence_source": ""
+      },
+      {
+        "mode": "knockout",
+        "mode_label_ja": "ノックアウト",
+        "rating": "未評価",
+        "rationale": "",
+        "evidence_source": ""
+      },
+      {
+        "mode": "bounty",
+        "mode_label_ja": "バウンティ",
+        "rating": "未評価",
+        "rationale": "",
+        "evidence_source": ""
+      },
+      {
+        "mode": "gem_grab",
+        "mode_label_ja": "ジェムグラブ",
+        "rating": "未評価",
+        "rationale": "",
+        "evidence_source": ""
+      },
+      {
+        "mode": "heist",
+        "mode_label_ja": "ヘイスト",
+        "rating": "未評価",
+        "rationale": "",
+        "evidence_source": ""
+      }
+    ],
+    "maps": {
+      "strong": [
+        {
+          "map_id": "",
+          "map_name": "",
+          "mode": "",
+          "rationale": "",
+          "evidence_source": ""
+        }
+      ],
+      "weak": [
+        {
+          "map_id": "",
+          "map_name": "",
+          "mode": "",
+          "rationale": "",
+          "evidence_source": ""
+        }
+      ]
+    },
+    "matchups": {
+      "favorable": [
+        {
+          "name": "",
+          "icon": "images/.png",
+          "link": "brawlers/.html",
+          "reason": "",
+          "reason_tags": [],
+          "evidence_source": ""
+        }
+      ],
+      "unfavorable": [
+        {
+          "name": "",
+          "icon": "images/.png",
+          "link": "brawlers/.html",
+          "reason": "",
+          "reason_tags": [],
+          "evidence_source": ""
+        }
+      ]
+    },
+    "compositions": [
+      {
+        "name": "",
+        "members": [],
+        "mode": "",
+        "map_context": "",
+        "rationale": "",
+        "verified_in_competitive": false,
+        "evidence_source": ""
+      }
+    ],
+    "tips_and_combos": [
+      {
+        "tip": "",
+        "rationale": "",
+        "evidence_source": ""
+      }
+    ]
+  }
+}

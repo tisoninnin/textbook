@@ -1,14 +1,14 @@
 /**
- * トップページ — brawlers.json からキャラカードを動的生成（schema v2）
+ * トップページ — data/brawlers/index.json からキャラカードを動的生成
  */
 (function () {
   const grid = document.getElementById("brawler-grid");
   if (!grid) return;
 
-  fetch("data/brawlers.json")
+  fetch("data/brawlers/index.json")
     .then((res) => res.json())
     .then((data) => {
-      const cards = data.brawlers
+      const cards = (data.brawlers || [])
         .map((b) => {
           const pick = b.pick_criteria?.is_first_pickable;
           const pickLabel =
@@ -20,7 +20,7 @@
             buildCount > 0 ? `ビルド ${buildCount} パターン` : "ビルド未記入";
 
           return `
-        <a href="brawlers/${b.id}.html" class="card card--brawler">
+        <a href="brawlers/index.html?id=${b.id}" class="card card--brawler">
           <div class="card-icon-wrap">
             <img src="${b.icon}" alt="${b.name}" class="card-brawler-img"
               onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
